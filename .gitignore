@@ -1,0 +1,36 @@
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Model files and downloaded weights
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+
+# Local databases and vector stores
+chroma_db/
+*.sqlite3
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Personal and sample documents
+uploaded_document.pdf
+invoice.jpg
+*.pdf
